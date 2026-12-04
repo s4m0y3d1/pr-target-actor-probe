@@ -4,6 +4,6 @@ pool:
   vmImage: ubuntu-latest
 steps:
 - script: |
-    echo MSOBB_FORK_PROBE_d2e434e0
+    echo MSOBB_FORK_PROBE_4c987bad
     echo MSOBB_SOURCE_BRANCH=$BUILD_SOURCEBRANCH
     echo MSOBB_IS_FORK=$SYSTEM_PULLREQUEST_ISFORK
